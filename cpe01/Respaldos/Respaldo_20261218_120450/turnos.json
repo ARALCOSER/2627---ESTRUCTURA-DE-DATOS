@@ -1,0 +1,52 @@
+[
+  {
+    "IdTurno": 1,
+    "CedulaPaciente": "0602961740",
+    "Fecha": "2026-12-22T00:00:00",
+    "Hora": "12:00:00",
+    "Especialidad": "Dermatolog\u00EDa",
+    "ValorConsulta": 20,
+    "AtencionPrioritaria": false,
+    "Estado": "A"
+  },
+  {
+    "IdTurno": 2,
+    "CedulaPaciente": "0602359861",
+    "Fecha": "2026-12-22T00:00:00",
+    "Hora": "08:00:00",
+    "Especialidad": "Dermatolog\u00EDa",
+    "ValorConsulta": 20,
+    "AtencionPrioritaria": false,
+    "Estado": "X"
+  },
+  {
+    "IdTurno": 3,
+    "CedulaPaciente": "1204429268",
+    "Fecha": "2026-12-18T00:00:00",
+    "Hora": "16:30:00",
+    "Especialidad": "Pediatr\u00EDa",
+    "ValorConsulta": 30,
+    "AtencionPrioritaria": false,
+    "Estado": "R"
+  },
+  {
+    "IdTurno": 4,
+    "CedulaPaciente": "1900862044",
+    "Fecha": "2026-12-25T00:00:00",
+    "Hora": "14:00:00",
+    "Especialidad": "Neurolog\u00EDa",
+    "ValorConsulta": 45,
+    "AtencionPrioritaria": false,
+    "Estado": "C"
+  },
+  {
+    "IdTurno": 5,
+    "CedulaPaciente": "0602961740",
+    "Fecha": "2026-12-18T00:00:00",
+    "Hora": "11:30:00",
+    "Especialidad": "Pediatr\u00EDa",
+    "ValorConsulta": 25,
+    "AtencionPrioritaria": true,
+    "Estado": "R"
+  }
+]

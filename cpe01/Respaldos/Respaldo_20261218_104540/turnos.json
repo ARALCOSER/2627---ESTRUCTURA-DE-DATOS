@@ -1,0 +1,12 @@
+[
+  {
+    "IdTurno": 1,
+    "CedulaPaciente": "0602961740",
+    "Fecha": "2026-12-22T00:00:00",
+    "Hora": "12:00:00",
+    "Especialidad": "Dermatolog\u00EDa",
+    "ValorConsulta": 20,
+    "AtencionPrioritaria": false,
+    "Estado": "R"
+  }
+]
