@@ -1,4 +1,4 @@
-# Sistema de Gestión de Turnos Médicos — Clínica "SAN JOSE"
+# 🏥 Sistema de Gestión de Turnos Médicos — Clínica "SAN JOSE"
 
 Proyecto académico desarrollado en **C# (.NET 11)** para la asignatura **Estructura de Datos (UEA-L-UFB-032)** — Unidad I: Tipos de datos (Guía de Prácticas #01).
 
@@ -6,14 +6,14 @@ Proyecto académico desarrollado en **C# (.NET 11)** para la asignatura **Estruc
 
 ---
 
-## Problema seleccionado
+## 🎯 Problema seleccionado
 **B. Turnos de pacientes de una clínica**
 - **Datos base:** Cédula ecuatoriana (con validación de dígito verificador), nombres completos, edad, especialidad médica, fecha y hora del turno, valor de consulta, atención prioritaria y estado del turno.
 - **Matriz y reporte de resumen:** Matriz semanal de disponibilidad por franja horaria y día laboral, además de estadísticas generales.
 
 ---
 
-## Cumplimiento de la rúbrica
+## ✅ Cumplimiento de la rúbrica
 
 1. **Estructuras de datos de la unidad (sin colecciones dinámicas como `List<T>`):**
    - **Vectores (`[]`):** `Paciente[]`, `TurnoMedico[]`, `string[]` (especialidades) y `TimeSpan[]` (franjas horarias), con redimensionamiento manual en `GestorPacientes` y `GestorTurnos`.
@@ -31,7 +31,7 @@ Proyecto académico desarrollado en **C# (.NET 11)** para la asignatura **Estruc
 
 ---
 
-## Requisitos y ejecución
+## ⚙️ Requisitos y ejecución
 - [.NET SDK 11.0](https://dotnet.microsoft.com/) (Windows)
 
 1. Abrir una terminal en la carpeta del proyecto (`cpe01`).
@@ -40,7 +40,7 @@ Proyecto académico desarrollado en **C# (.NET 11)** para la asignatura **Estruc
    dotnet run
    ```
 
-## Opciones del menú principal (12 opciones)
+## 📋 Opciones del menú principal (12 opciones)
 1. Registrar paciente  
 2. Listar pacientes  
 3. Buscar paciente por cédula  
